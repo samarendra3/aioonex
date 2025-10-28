@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html class="no-js" lang="">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>Aioonex Job Portal</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/logo/smalllogo.png"
+    />
+    
+
+    <!-- ======== CSS here ======== -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/lineicons.css" />
+    <link rel="stylesheet" href="assets/css/animate.css" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+   
+
+    <!-- ======== preloader start ======== -->
+    <div class="preloader">
+      <div class="loader">
+        <div class="spinner">
+          <div class="spinner-container">
+            <div class="spinner-rotator">
+              <div class="spinner-left">
+                <div class="spinner-circle"></div>
+              </div>
+              <div class="spinner-right">
+                <div class="spinner-circle"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- preloader end -->
+
+    <!-- ======== header start ======== -->
+    <header class="header">
+      <div class="navbar-area">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-12">
+              <nav class="navbar navbar-expand-lg">
+                <a class="navbar-brand" href="index.html">
+                  <img src="assets/img/logo/logiaionex.png" alt="Logo" />
+                </a>
+                <button
+                  class="navbar-toggler"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#navbarSupportedContent"
+                  aria-controls="navbarSupportedContent"
+                  aria-expanded="false"
+                  aria-label="Toggle navigation"
+                >
+                  <span class="toggler-icon"></span>
+                  <span class="toggler-icon"></span>
+                  <span class="toggler-icon"></span>
+                </button>
+
+                <div
+                  class="collapse navbar-collapse sub-menu-bar"
+                  id="navbarSupportedContent"
+                >
+                  <ul  class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                      <a class="page-scroll active" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                      <a class="" href="job_search.html">Jobs Search</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="page-scroll" href="#blog">Blog</a>
+                    </li>
+
+                    <li class="nav-item">
+                      <a class="page-scroll" href="#why">Contact</a>
+                    </li>
+                    
+                <li class="nav-item nav-btn">
+                  <a class="btn btn-sign" href="#"><i class="lni lni-enter"></i>&nbsp;Sign in</a>
+                </li>
+
+               <li class="nav-item nav-btn">
+  <a class="btn btn-post" href="#">
+    <i class="lni lni-briefcase"></i>&nbsp; Post Jobs
+  </a>
+</li>
+
+                  </ul>
+                </div>
+
+                 
+                   
+                    
+                <!-- navbar collapse -->
+              </nav>
+              <!-- navbar -->
+            </div>
+          </div>
+          <!-- row -->
+        </div>
+        <!-- container -->
+      </div>
+      <!-- navbar area -->
+    </header>
+    <!-- ======== header end ======== -->
+
+
+
+
+    <!-- ======== hero-section start ======== -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center position-relative">
+          <div class="col-lg-6">
+            <div class="hero-content" >
+              <h5 class="wow fadeInUp">We Have 250,000+ Live Jobs</h5>
+              <h1 class="wow fadeInUp" data-wow-delay=".4s">
+                Find The Job <span class="highlight">Easiest Way</span> That Fits Your Life
+              </h1>
+              <p class="wow fadeInUp" data-wow-delay=".6s">
+               Find the right job, connect with the right people, and grow in the right direction — all in one place.
+              </p>
+             <!-- Job Search Form -->
+
+
+
+  <form class="job-search-form-inline wow fadeInUp" data-wow-delay=".8s" action="/search-jobs" method="GET">
+        
+        
+        <div class="input-icon">
+            <i class="lni lni-briefcase"></i>
+            <input type="text" name="keyword" placeholder="Job title, keywords..." required>
+        </div>
+
+        <div class="input-icon">
+            <i class="lni lni-map-marker"></i>
+            <input type="text" name="location" placeholder="City, state, or zip">
+        </div>
+
+        <div class="input-icon select-icon">
+            <i class="lni lni-grid-alt"></i>
+            <select name="category">
+                <option value="">Select Category</option>
+                <option value="it">IT & Software</option>
+                <option value="marketing">Marketing</option>
+                <option value="design">Design</option>
+                <option value="finance">Finance</option>
+                <option value="education">Education</option>
+            </select>
+        </div>
+
+        <button type="submit" class="search-btn">
+            <i class="lni lni-search-alt"></i>
+            <span>Search </span>
+        </button>
+    </form>
+
+<!-- ✅ Popular Searches -->
+  <div class="popular-searches wow fadeInUp" data-wow-delay="1s">
+    <span class="label">Popular Searches:</span>
+    <ul>
+      <li><a href="/search-jobs?keyword=Developer">Developer</a></li>
+      <li><a href="/search-jobs?keyword=Designer">Designer</a></li>
+      <li><a href="/search-jobs?keyword=Marketing">Marketing</a></li>
+      <li><a href="/search-jobs?keyword=Finance">Finance</a></li>
+      <li><a href="/search-jobs?keyword=Teaching">Teaching</a></li>
+    </ul>
+  </div>
+
+  <!-- ✅ Candidate Photo Strip -->
+  <div class="candidate-strip wow fadeInUp" data-wow-delay="1.2s">
+    <div class="avatars">
+      <img src="https://i.pravatar.cc/40?img=1" alt="candidate">
+      <img src="https://i.pravatar.cc/40?img=2" alt="candidate">
+      <img src="https://i.pravatar.cc/40?img=3" alt="candidate">
+      <img src="https://i.pravatar.cc/40?img=4" alt="candidate">
+      <img src="https://i.pravatar.cc/40?img=5" alt="candidate">
+    </div>
+    <span><strong>10k+</strong> Candidates hired through us</span>
+  </div>
+
+            </div>
+          </div>
+          <div class="col-lg-6">
+           <div class="hero-img-wrapper wow fadeInUp" data-wow-delay=".5s" >
+  <div class="circle-bg"></div>
+ 
+  <div class="circle-bg-outline"></div> 
+
+  
+  <img src="assets/img/hero/herobanner.png" alt="Hero Banner" class="hero-img w-100"/>
+</div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== hero-section end ======== -->
+
+
+    <!-- ======== feature-section start ======== -->
+    <section id="features" class="feature-section pt-100">
+      <div class="container">
+      
+    <div class="section-header wow fadeInUp" data-wow-delay=".2s">
+      <h5 class="section-title">Our Category</h5>
+      <h3>Browse By Category</h3>
+      <p class="section-description">
+       Search Your Career Opportunity With Our Category
+      </p>
+    </div>
+
+
+
+        <div class="row g-4">
+    <!-- Marketing & Sales -->
+    <div class="col-lg-3 col-md-6">
+      <div class="job-category-card category-marketing">
+        
+        <div class="job-icon"><i class="lni lni-bullhorn"></i></div>
+        <div class="job-info">
+          <h3>Marketing & Sales</h3>
+          <span class="job-count">1,240 Jobs</span>
+        </div>
+        <div class="job-arrow">
+          <i class="lni lni-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Finance -->
+    <div class="col-lg-3 col-md-6">
+      <div class="job-category-card category-finance">
+      
+        <div class="job-icon"><i class="lni lni-money-protection"></i></div>
+        <div class="job-info">
+          <h3>Finance</h3>
+          <span class="job-count">850 Jobs</span>
+        </div>
+        <div class="job-arrow">
+          <i class="lni lni-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Human Resource -->
+    <div class="col-lg-3 col-md-6">
+      <div class="job-category-card category-hr">
+        
+        <div class="job-icon"><i class="lni lni-users"></i></div>
+        <div class="job-info">
+          <h3>Human Resource</h3>
+          <span class="job-count">720 Jobs</span>
+        </div>
+        <div class="job-arrow">
+          <i class="lni lni-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Customer Service -->
+    <div class="col-lg-3 col-md-6">
+      <div class="job-category-card category-cs">
+      
+        <div class="job-icon"><i class="lni lni-headphone"></i></div>
+        <div class="job-info">
+          <h3>Customer Service</h3>
+          <span class="job-count">660 Jobs</span>
+        </div>
+        <div class="job-arrow">
+          <i class="lni lni-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Management Software -->
+    <div class="col-lg-3 col-md-6">
+      <div class="job-category-card category-management">
+       
+        <div class="job-icon"><i class="lni lni-briefcase"></i></div>
+        <div class="job-info">
+          <h3>Management Software</h3>
+          <span class="job-count">540 Jobs</span>
+        </div>
+        <div class="job-arrow">
+          <i class="lni lni-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Retail & Product -->
+    <div class="col-lg-3 col-md-6">
+      <div class="job-category-card category-retail">
+        
+        <div class="job-icon"><i class="lni lni-cart"></i></div>
+        <div class="job-info">
+          <h3>Retail & Product</h3>
+          <span class="job-count">480 Jobs</span>
+        </div>
+        <div class="job-arrow">
+          <i class="lni lni-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Security Analyst -->
+    <div class="col-lg-3 col-md-6">
+      <div class="job-category-card category-security">
+      
+        <div class="job-icon"><i class="lni lni-shield"></i></div>
+        <div class="job-info">
+          <h3>Security Analyst</h3>
+          <span class="job-count">320 Jobs</span>
+        </div>
+        <div class="job-arrow">
+          <i class="lni lni-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Marketing Search -->
+    <div class="col-lg-3 col-md-6">
+      <div class="job-category-card category-marketing2">
+       
+        <div class="job-icon"><i class="lni lni-search-alt"></i></div>
+        <div class="job-info">
+          <h3>Marketing Search</h3>
+          <span class="job-count">410 Jobs</span>
+        </div>
+        <div class="job-arrow">
+          <i class="lni lni-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Design -->
+    <div class="col-lg-3 col-md-6">
+      <div class="job-category-card category-design">
+      
+        <div class="job-icon"><i class="lni lni-paint"></i></div>
+        <div class="job-info">
+          <h3>Design</h3>
+          <span class="job-count">380 Jobs</span>
+        </div>
+        <div class="job-arrow">
+          <i class="lni lni-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Development -->
+    <div class="col-lg-3 col-md-6">
+      <div class="job-category-card category-development">
+        
+        <div class="job-icon"><i class="lni lni-code-alt"></i></div>
+        <div class="job-info">
+          <h3>Development</h3>
+          <span class="job-count">500 Jobs</span>
+        </div>
+        <div class="job-arrow">
+          <i class="lni lni-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Health & Care -->
+    <div class="col-lg-3 col-md-6">
+      <div class="job-category-card category-health">
+        
+        <div class="job-icon"><i class="lni lni-heart"></i></div>
+        <div class="job-info">
+          <h3>Health & Care</h3>
+          <span class="job-count">600 Jobs</span>
+        </div>
+        <div class="job-arrow">
+          <i class="lni lni-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== feature-section end ======== -->
+
+    <!-- ======== about-section start ======== -->
+    <section id="about" class="about-section pt-150">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Image Grid -->
+      <div class="col-xl-6 col-lg-6">
+        <div class="about-img-grid">
+          <div class="grid-item grid-item-1">
+            <img src="assets/img/about/about1.jpg" alt="about-img" class="w-100 rounded">
+          </div>
+          <div class="grid-item grid-item-2">
+            <img src="assets/img/about/about2.jpg" alt="about-img" class="w-100 rounded">
+          </div>
+          <div class="grid-item grid-item-3">
+            <img src="assets/img/about/about.jpg" alt="about-img" class="w-100 rounded">
+          </div>
+
+          <!-- Decorative shapes -->
+          <img src="assets/img/about/bgbgbg.png" class="shape shape-1" alt=""/>
+          <img src="assets/img/about/left-dots.svg" class="shape shape-2" alt=""/>
+        </div>
+      </div>
+
+      <!-- About Text -->
+      <div class="col-xl-6 col-lg-6">
+        <div class="about-content">
+          <div class="about-section-title mb-30">
+             <h5 class="about-section-text">CAREER TIPS</h5>
+            <h2 class="mb-25 wow fadeInUp" data-wow-delay=".2s">
+             Essential Career Tips to <span class="about-highlight-text">Achieve Your Goals</span>
+            </h2>
+            <p class="wow fadeInUp" data-wow-delay=".4s">
+              At Aioonex, we connect talented professionals with top employers. Explore thousands of job opportunities, get personalized recommendations, and access career resources to grow and succeed — your next opportunity is just a click away.
+            </p>
+             <ul class="career-tips-list">
+  <li><i class="lni lni-checkmark-circle"></i> Tailor your resume to match the job description.</li>
+  <li><i class="lni lni-checkmark-circle"></i> Research companies before interviews to stand out.</li>
+  <li><i class="lni lni-checkmark-circle"></i> Enhance your skills through online courses and certifications.</li>
+ 
+</ul>
+
+
+
+          </div>
+          <a
+            href="javascript:void(0)"
+            class="main-btn btn-hover border-btn wow fadeInUp"
+            data-wow-delay=".6s"
+          >
+            Find Your Job
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+    </section>
+    <!-- ======== about-section end ======== -->
+
+  
+<!-- ======== Counter Section Start ======== -->
+<section id="counter" class="counter-section pt-100">
+  <div class="container">
+    <div class="row justify-content-center">
+      
+      <!-- Counter Item -->
+      <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 mb-4">
+        <div class="counter-box wow fadeInUp" data-wow-delay=".2s">
+          <div class="counter-content">
+            <div class="counter-icon">
+              <i class="lni lni-user"></i>
+            </div>
+            <div class="counter-text">
+              <h2 class="counter-number" data-target="25000">0</h2>
+              <p class="counter-label">Daily Users</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Counter Item -->
+      <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 mb-4">
+        <div class="counter-box wow fadeInUp" data-wow-delay=".3s">
+          <div class="counter-content">
+            <div class="counter-icon">
+              <i class="lni lni-briefcase"></i>
+            </div>
+            <div class="counter-text">
+              <h2 class="counter-number" data-target="12000">0</h2>
+              <p class="counter-label">Job Positions</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Counter Item -->
+      <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 mb-4">
+        <div class="counter-box wow fadeInUp" data-wow-delay=".4s">
+          <div class="counter-content">
+            <div class="counter-icon">
+              <i class="lni lni-smile"></i>
+            </div>
+            <div class="counter-text">
+              <h2 class="counter-number" data-target="8500">0</h2>
+              <p class="counter-label">Happy Clients</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Counter Item -->
+      <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 mb-4">
+        <div class="counter-box wow fadeInUp" data-wow-delay=".5s">
+          <div class="counter-content">
+            <div class="counter-icon">
+              <i class="lni lni-apartment"></i>
+            </div>
+            <div class="counter-text">
+              <h2 class="counter-number" data-target="4800">0</h2>
+              <p class="counter-label">Total Employers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ======== Counter Section End ======== -->
+
+
+
+<!-- ======== Recent Jobs Section Start ======== -->
+<section id="recent-jobs" class="recent-jobs-section pt-100 pb-100">
+  <div class="container">
+    <div class="section-header wow fadeInUp" data-wow-delay=".2s">
+      <h5 class="section-title">Recent Jobs</h5>
+      <h3>Latest Job Openings</h3>
+      <p class="section-description">
+        Explore the most recent opportunities and apply today.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Job Card -->
+      <div class="col-lg-4 col-md-6">
+        <div class="job-post-card wow fadeInUp" data-wow-delay=".2s">
+          <div class="job-top d-flex align-items-center">
+            <div class="company-logo">
+              <img src="assets/img/company/company1.png" alt="Company Logo">
+            </div>
+            <div class="job-info ms-3">
+              <h4 class="job-title">Frontend Developer</h4>
+              <p class="company-name">TechNova Pvt Ltd</p>
+            </div>
+          </div>
+
+          <div class="job-meta d-flex flex-wrap gap-2 mt-3">
+            <span class="meta-item"><i class="lni lni-briefcase"></i> IT / Development</span>
+            <span class="meta-item"><i class="lni lni-timer"></i> Full Time</span>
+            <span class="meta-item"><i class="lni lni-alarm"></i> 2 hours ago</span>
+            <span class="meta-item"><i class="lni lni-map-marker"></i> Bangalore</span>
+          </div>
+
+          <div class="job-skills mt-3">
+            <span class="skill-badge">HTML</span>
+            <span class="skill-badge">CSS</span>
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">React</span>
+          </div>
+
+          <div class="job-footer d-flex justify-content-between align-items-center mt-3">
+            <span class="salary">₹45,000 - ₹60,000 / Month</span>
+            <a href="#" class="apply-btn">Apply Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job Card 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="job-post-card wow fadeInUp" data-wow-delay=".3s">
+          <div class="job-top d-flex align-items-center">
+            <div class="company-logo">
+              <img src="assets/img/company/company2.png" alt="Company Logo">
+            </div>
+            <div class="job-info ms-3">
+              <h4 class="job-title">Marketing Manager</h4>
+              <p class="company-name">BrightEdge Marketing</p>
+            </div>
+          </div>
+
+          <div class="job-meta d-flex flex-wrap gap-2 mt-3">
+            <span class="meta-item"><i class="lni lni-briefcase"></i> Marketing</span>
+            <span class="meta-item"><i class="lni lni-timer"></i> Part Time</span>
+            <span class="meta-item"><i class="lni lni-alarm"></i> 5 hours ago</span>
+            <span class="meta-item"><i class="lni lni-map-marker"></i> Mumbai</span>
+          </div>
+
+          <div class="job-skills mt-3">
+            <span class="skill-badge">SEO</span>
+            <span class="skill-badge">Content Marketing</span>
+            <span class="skill-badge">Social Media</span>
+          </div>
+
+          <div class="job-footer d-flex justify-content-between align-items-center mt-3">
+            <span class="salary">₹35,000 - ₹50,000 / Month</span>
+            <a href="#" class="apply-btn">Apply Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job Card 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="job-post-card wow fadeInUp" data-wow-delay=".4s">
+          <div class="job-top d-flex align-items-center">
+            <div class="company-logo">
+              <img src="assets/img/company/company3.png" alt="Company Logo">
+            </div>
+            <div class="job-info ms-3">
+              <h4 class="job-title">UI/UX Designer</h4>
+              <p class="company-name">DesignHub Studio</p>
+            </div>
+          </div>
+
+          <div class="job-meta d-flex flex-wrap gap-2 mt-3">
+            <span class="meta-item"><i class="lni lni-briefcase"></i> Design</span>
+            <span class="meta-item"><i class="lni lni-timer"></i> Internship</span>
+            <span class="meta-item"><i class="lni lni-alarm"></i> 1 day ago</span>
+            <span class="meta-item"><i class="lni lni-map-marker"></i> Delhi</span>
+          </div>
+
+          <div class="job-skills mt-3">
+            <span class="skill-badge">Figma</span>
+            <span class="skill-badge">Adobe XD</span>
+            <span class="skill-badge">Sketch</span>
+          </div>
+
+          <div class="job-footer d-flex justify-content-between align-items-center mt-3">
+            <span class="salary">₹25,000 - ₹35,000 / Month</span>
+            <a href="#" class="apply-btn">Apply Now</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Job Card 4 -->
+<div class="col-lg-4 col-md-6">
+  <div class="job-post-card wow fadeInUp" data-wow-delay=".5s">
+    <div class="job-top d-flex align-items-center">
+      <div class="company-logo">
+        <img src="assets/img/company/company4.png" alt="Company Logo">
+      </div>
+      <div class="job-info ms-3">
+        <h4 class="job-title">Backend Developer</h4>
+        <p class="company-name">CodeCrafters Pvt Ltd</p>
+      </div>
+    </div>
+
+    <div class="job-meta d-flex flex-wrap gap-2 mt-3">
+      <span class="meta-item"><i class="lni lni-briefcase"></i> IT / Development</span>
+      <span class="meta-item"><i class="lni lni-timer"></i> Full Time</span>
+      <span class="meta-item"><i class="lni lni-alarm"></i> 3 hours ago</span>
+      <span class="meta-item"><i class="lni lni-map-marker"></i> Hyderabad</span>
+    </div>
+
+    <div class="job-skills mt-3">
+      <span class="skill-badge">Node.js</span>
+      <span class="skill-badge">Express</span>
+      <span class="skill-badge">MongoDB</span>
+    </div>
+
+    <div class="job-footer d-flex justify-content-between align-items-center mt-3">
+      <span class="salary">₹50,000 - ₹70,000 / Month</span>
+      <a href="#" class="apply-btn">Apply Now</a>
+    </div>
+  </div>
+</div>
+
+<!-- Job Card 5 -->
+<div class="col-lg-4 col-md-6">
+  <div class="job-post-card wow fadeInUp" data-wow-delay=".6s">
+    <div class="job-top d-flex align-items-center">
+      <div class="company-logo">
+        <img src="assets/img/company/company5.png" alt="Company Logo">
+      </div>
+      <div class="job-info ms-3">
+        <h4 class="job-title">Digital Marketing Executive</h4>
+        <p class="company-name">WebGrowth Solutions</p>
+      </div>
+    </div>
+
+    <div class="job-meta d-flex flex-wrap gap-2 mt-3">
+      <span class="meta-item"><i class="lni lni-briefcase"></i> Marketing</span>
+      <span class="meta-item"><i class="lni lni-timer"></i> Part Time</span>
+      <span class="meta-item"><i class="lni lni-alarm"></i> 6 hours ago</span>
+      <span class="meta-item"><i class="lni lni-map-marker"></i> Pune</span>
+    </div>
+
+    <div class="job-skills mt-3">
+      <span class="skill-badge">SEO</span>
+      <span class="skill-badge">Google Ads</span>
+      <span class="skill-badge">Content Creation</span>
+    </div>
+
+    <div class="job-footer d-flex justify-content-between align-items-center mt-3">
+      <span class="salary">₹30,000 - ₹45,000 / Month</span>
+      <a href="#" class="apply-btn">Apply Now</a>
+    </div>
+  </div>
+</div>
+
+<!-- Job Card 6 -->
+<div class="col-lg-4 col-md-6">
+  <div class="job-post-card wow fadeInUp" data-wow-delay=".7s">
+    <div class="job-top d-flex align-items-center">
+      <div class="company-logo">
+        <img src="assets/img/company/company6.png" alt="Company Logo">
+      </div>
+      <div class="job-info ms-3">
+        <h4 class="job-title">Graphic Designer</h4>
+        <p class="company-name">Creative Minds Studio</p>
+      </div>
+    </div>
+
+    <div class="job-meta d-flex flex-wrap gap-2 mt-3">
+      <span class="meta-item"><i class="lni lni-briefcase"></i> Design</span>
+      <span class="meta-item"><i class="lni lni-timer"></i> Internship</span>
+      <span class="meta-item"><i class="lni lni-alarm"></i> 1 day ago</span>
+      <span class="meta-item"><i class="lni lni-map-marker"></i> Chennai</span>
+    </div>
+
+    <div class="job-skills mt-3">
+      <span class="skill-badge">Photoshop</span>
+      <span class="skill-badge">Illustrator</span>
+      <span class="skill-badge">Figma</span>
+    </div>
+
+    <div class="job-footer d-flex justify-content-between align-items-center mt-3">
+      <span class="salary">₹20,000 - ₹30,000 / Month</span>
+      <a href="#" class="apply-btn">Apply Now</a>
+    </div>
+  </div>
+</div>
+
+
+    </div>
+  </div>
+</section>
+<!-- ======== Recent Jobs Section End ======== -->
+
+
+
+
+<!-- ======== Top Employers Section Start ======== -->
+<section id="top-employers" class="top-employers-section pt-100 pb-100">
+  <div class="container">
+    <div class="section-header text-center wow fadeInUp" data-wow-delay=".2s">
+      <h5 class="section-title">Employers</h5>
+      <h3>Leading Companies</h3>
+      <p class="section-description">
+        Discover top companies and explore job openings near you.
+      </p>
+    </div>
+
+    <div class="row employer-row">
+
+      <!-- Employer 1 -->
+      <div class="col-lg-3 col-md-12 employer-col wow fadeInUp" data-wow-delay=".2s">
+        <div class="employer-card d-flex align-items-center">
+          <div class="employer-logo">
+            <img src="assets/img/company/company1.png" alt="Company 1 Logo">
+          </div>
+          <div class="employer-info">
+            <h4>Tech Solutions Inc.</h4>
+            <p><strong>Openings:</strong> 25</p>
+            <p><strong>Location:</strong> New York, USA</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employer 2 -->
+      <div class="col-lg-3 col-md-12 employer-col wow fadeInUp" data-wow-delay=".3s">
+        <div class="employer-card d-flex align-items-center">
+          <div class="employer-logo">
+            <img src="assets/img/company/company2.png" alt="Company 2 Logo">
+          </div>
+          <div class="employer-info">
+            <h4>Creative Minds LLC</h4>
+            <p><strong>Openings:</strong> 15</p>
+            <p><strong>Location:</strong> London, UK</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employer 3 -->
+      <div class="col-lg-3 col-md-12 employer-col wow fadeInUp" data-wow-delay=".4s">
+        <div class="employer-card d-flex align-items-center">
+          <div class="employer-logo">
+            <img src="assets/img/company/company3.png" alt="Company 3 Logo">
+          </div>
+          <div class="employer-info">
+            <h4>Innovatech Corp.</h4>
+            <p><strong>Openings:</strong> 30</p>
+            <p><strong>Location:</strong> San Francisco, USA</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employer 4 -->
+      <div class="col-lg-3 col-md-12 employer-col wow fadeInUp" data-wow-delay=".5s">
+        <div class="employer-card d-flex align-items-center">
+          <div class="employer-logo">
+            <img src="assets/img/company/company4.png" alt="Company 4 Logo">
+          </div>
+          <div class="employer-info">
+            <h4>Global Enterprises</h4>
+            <p><strong>Openings:</strong> 12</p>
+            <p><strong>Location:</strong> Berlin, Germany</p>
+          </div>
+        </div>
+      </div>
+
+
+        <!-- Employer 1 -->
+      <div class="col-lg-3 col-md-12 employer-col wow fadeInUp" data-wow-delay=".2s">
+        <div class="employer-card d-flex align-items-center">
+          <div class="employer-logo">
+            <img src="assets/img/company/company1.png" alt="Company 1 Logo">
+          </div>
+          <div class="employer-info">
+            <h4>Tech Solutions Inc.</h4>
+            <p><strong>Openings:</strong> 25</p>
+            <p><strong>Location:</strong> New York, USA</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employer 2 -->
+      <div class="col-lg-3 col-md-12 employer-col wow fadeInUp" data-wow-delay=".3s">
+        <div class="employer-card d-flex align-items-center">
+          <div class="employer-logo">
+            <img src="assets/img/company/company2.png" alt="Company 2 Logo">
+          </div>
+          <div class="employer-info">
+            <h4>Creative Minds LLC</h4>
+            <p><strong>Openings:</strong> 15</p>
+            <p><strong>Location:</strong> London, UK</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employer 3 -->
+      <div class="col-lg-3 col-md-12 employer-col wow fadeInUp" data-wow-delay=".4s">
+        <div class="employer-card d-flex align-items-center">
+          <div class="employer-logo">
+            <img src="assets/img/company/company3.png" alt="Company 3 Logo">
+          </div>
+          <div class="employer-info">
+            <h4>Innovatech Corp.</h4>
+            <p><strong>Openings:</strong> 30</p>
+            <p><strong>Location:</strong> San Francisco, USA</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employer 4 -->
+      <div class="col-lg-3 col-md-12 employer-col wow fadeInUp" data-wow-delay=".5s">
+        <div class="employer-card d-flex align-items-center">
+          <div class="employer-logo">
+            <img src="assets/img/company/company4.png" alt="Company 4 Logo">
+          </div>
+          <div class="employer-info">
+            <h4>Global Enterprises</h4>
+            <p><strong>Openings:</strong> 12</p>
+            <p><strong>Location:</strong> Berlin, Germany</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ======== Top Employers Section End ======== -->
+
+
+
+
+
+
+
+
+
+    <!-- ======== subscribe-section start ======== -->
+    <section id="blog" class="blog-section mb-50">
+  <div class="container">
+    <!-- Section Header -->
+    <div class="section-header  mb-5">
+      <h5 class="section-title">Our Blog</h5>
+      <h3 class="mb-3">Latest Career Insights</h3>
+      <p class="section-description">
+        Stay updated with career tips, hiring trends, and industry insights to give your job search an edge.
+      </p>
+    </div>
+
+    <!-- Blog Grid -->
+    <div class="row g-4">
+      <!-- Blog Card 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="blog-card rounded shadow-sm overflow-hidden bg-white h-100">
+          <div class="blog-img position-relative overflow-hidden">
+            <img src="assets/img/blog/blog1.jpg" alt="Blog 1" class="img-fluid w-100">
+            <div class="blog-date">
+              <span>18</span> Oct 2025
+            </div>
+          </div>
+          <div class="blog-content p-4">
+            <h5 class="blog-title mb-2">
+              <a href="#" class="text-dark">5 Tips to Ace Your Next Job Interview</a>
+            </h5>
+            <p class="blog-excerpt mb-3">
+              Learn how to prepare strategically and confidently for your upcoming interview with these expert tips.
+            </p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Card 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="blog-card rounded shadow-sm overflow-hidden bg-white h-100">
+          <div class="blog-img position-relative overflow-hidden">
+            <img src="assets/img/blog/blog2.jpg" alt="Blog 2" class="img-fluid w-100">
+            <div class="blog-date">
+              <span>12</span> Oct 2025
+            </div>
+          </div>
+          <div class="blog-content p-4">
+            <h5 class="blog-title mb-2">
+              <a href="#" class="text-dark">Top 10 In-Demand Skills for 2026</a>
+            </h5>
+            <p class="blog-excerpt mb-3">
+              Discover which skills are expected to dominate the job market in the upcoming year.
+            </p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Card 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="blog-card rounded shadow-sm overflow-hidden bg-white h-100">
+          <div class="blog-img position-relative overflow-hidden">
+            <img src="assets/img/blog/blog3.jpg" alt="Blog 3" class="img-fluid w-100">
+            <div class="blog-date">
+              <span>05</span> Oct 2025
+            </div>
+          </div>
+          <div class="blog-content p-4">
+            <h5 class="blog-title mb-2">
+              <a href="#" class="text-dark">How to Write a CV That Gets You Noticed</a>
+            </h5>
+            <p class="blog-excerpt mb-3">
+              Craft a standout CV that highlights your strengths and catches recruiters’ attention.
+            </p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    <!-- ======== subscribe-section end ======== -->
+
+
+
+
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
+/>
+
+<section id="companies" class="company-section pb-30">
+  <div class="container">
+    <!-- Swiper Slider -->
+    <div class="swiper company-swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide text-center">
+          <img src="assets/img/company/1.jpg" alt="Company 1" class="img-fluid" />
+        </div>
+        <div class="swiper-slide text-center">
+          <img src="assets/img/company/2.jpg" alt="Company 2" class="img-fluid" />
+        </div>
+        <div class="swiper-slide text-center">
+          <img src="assets/img/company/3.jpg" alt="Company 3" class="img-fluid" />
+        </div>
+        <div class="swiper-slide text-center">
+          <img src="assets/img/company/4.jpg" alt="Company 4" class="img-fluid" />
+        </div>
+        <div class="swiper-slide text-center">
+          <img src="assets/img/company/5.jpg" alt="Company 5" class="img-fluid" />
+        </div>
+        <div class="swiper-slide text-center">
+          <img src="assets/img/company/6.jpg" alt="Company 6" class="img-fluid" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="modern-footer text-white pt-80 pb-30 position-relative">
+
+
+  
+  <div class="footer-shapes">
+    <span class="circle circle-1"></span>
+    <span class="circle circle-2"></span>
+    <span class="circle circle-3"></span>
+    <span class="ribbon"></span>
+  </div>
+
+  <div class="container">
+    <div class="row gy-5">
+      
+     
+      <div class="col-xl-4 col-lg-4 col-md-6">
+        <div class="footer-widget pe-lg-4">
+          <div class="logo mb-3">
+            <a href="index.html">
+              <img src="assets/img/logo/logiaionex.png" alt="Logo" class="img-fluid" style="max-width:180px;">
+            </a>
+          </div>
+          <p class="mb-4">
+            JobPortal helps professionals and companies connect with the best opportunities. Your career journey starts here.
+          </p>
+
+          <div class="store-buttons d-flex flex-wrap gap-3">
+            <a href="#" class="store-btn">
+              <img src="assets/img/store/ic2.webp" alt="Download on the App Store">
+            </a>
+            <a href="#" class="store-btn">
+              <img src="assets/img/store/ic1.webp" alt="Get it on Google Play">
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-xl-2 col-lg-2 col-md-6">
+        <div class="footer-widget">
+          <h4 class="widget-title mb-4">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+            <li><a href="employers.html">Employers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Resources -->
+      <div class="col-xl-2 col-lg-2 col-md-6">
+        <div class="footer-widget">
+          <h4 class="widget-title mb-4">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="career-tips.html">Career Tips</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="support.html">Support</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-xl-4 col-lg-4 col-md-6">
+        <div class="footer-widget">
+          <h4 class="widget-title mb-4">Get in Touch</h4>
+          <ul class="contact-info">
+            <li>
+              <i class="lni lni-map-marker"></i>
+              123 Aioonex Street, Bhubaneswar, Odisha, India
+            </li>
+            <li>
+              <i class="lni lni-envelope"></i>
+              <a href="mailto:info@aioonex.com">info@aioonex.com</a>
+            </li>
+            <li>
+              <i class="lni lni-phone"></i>
+              <a href="tel:+919876543210">+91 98765 43210</a>
+            </li>
+          </ul>
+
+          <ul class="socials d-flex gap-3 mt-3">
+            <li><a href="#"><i class="lni lni-facebook-filled"></i></a></li>
+            <li><a href="#"><i class="lni lni-twitter-filled"></i></a></li>
+            <li><a href="#"><i class="lni lni-instagram-filled"></i></a></li>
+            <li><a href="#"><i class="lni lni-linkedin-original"></i></a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom mt-5 pt-4 text-center">
+      <p class="mb-0">&copy; 2025 Aioonex. All Rights Reserved. | Designed by Aioninnotech for job seekers</p>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+    <!-- ======== scroll-top ======== -->
+    <a href="#" class="scroll-top btn-hover">
+      <i class="lni lni-chevron-up"></i>
+    </a>
+
+    <!-- ======== JS here ======== -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script>
+const swiper = new Swiper('.company-swiper', {
+  loop: true, // Important for infinite scrolling
+  slidesPerView: 5,
+  spaceBetween: 30,
+  autoplay: {
+    delay: 2000,
+    disableOnInteraction: false,
+    pauseOnMouseEnter: true, // Pause when hover
+  },
+  speed: 1500, // Slide transition speed
+  breakpoints: {
+    320: { slidesPerView: 2, spaceBetween: 10 },
+    480: { slidesPerView: 3, spaceBetween: 15 },
+    768: { slidesPerView: 4, spaceBetween: 20 },
+    992: { slidesPerView: 5, spaceBetween: 30 },
+    1200: { slidesPerView: 6, spaceBetween: 30 },
+  },
+});
+</script>
+
+   
+
+
+    <script>
+  const counters = document.querySelectorAll('.counter-number');
+  counters.forEach(counter => {
+    const target = +counter.getAttribute('data-target');
+    const duration = 2000;
+    let start = 0;
+    const increment = target / (duration / 16);
+
+    function updateCounter() {
+      start += increment;
+      if (start < target) {
+        counter.textContent = Math.floor(start);
+        requestAnimationFrame(updateCounter);
+      } else {
+        counter.textContent = target.toLocaleString();
+      }
+    }
+    updateCounter();
+  });
+</script>
+
+  </body>
+</html>

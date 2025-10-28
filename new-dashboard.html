@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Posted Job || Aionex</title>
+  
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/image/logo/smalllogo.png">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Line Icons -->
+  <link href="https://cdn.lineicons.com/4.0/lineicons.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- DataTables CSS -->
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.7/css/dataTables.bootstrap5.min.css">
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: 'Poppins', sans-serif;
+    }
+    .table thead {
+      background-color: #3a0ca3;
+      color: white;
+    }
+    .action-btns i {
+      font-size: 18px;
+      cursor: pointer;
+      margin: 0 6px;
+      transition: 0.3s;
+    }
+    .action-btns i:hover {
+      transform: scale(1.2);
+    }
+    .card {
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+    .dataTables_wrapper .dataTables_filter input {
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      padding: 5px 10px;
+    }
+    .dataTables_wrapper .dataTables_length select {
+      border-radius: 6px;
+      padding: 3px 25px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="logo">
+        <a href="index.html" class="logo-big">
+          <img src="assets/image/logo/Logowhite.png" alt="Logo">
+        </a>
+        <a href="index.html" class="logo-small">
+          <img src="assets/image/logo/smalllogo.png" alt="Logo">
+        </a>
+      </div>
+    </div>
+
+    <div class="sidebar-menu">
+      <a href="index.html" class="menu-item active"><i class="lni lni-dashboard"></i><span>Dashboard</span></a>
+
+      <div class="menu-dropdown">
+        <div class="menu-item"><i class="lni lni-briefcase"></i><span>Jobs</span></div>
+        <div class="submenu">
+          <a href="posted-jobs.html" class="submenu-item active">Posted Jobs</a>
+          <a href="#" class="submenu-item">Inactive Jobs</a>
+          <a href="#" class="submenu-item">Active Jobs</a>
+        </div>
+      </div>
+
+      <div class="menu-dropdown">
+        <div class="menu-item"><i class="lni lni-users"></i><span>Candidates</span></div>
+        <div class="submenu">
+          <a href="#" class="submenu-item">Saved Candidates</a>
+          <a href="#" class="submenu-item">Applied Candidates</a>
+          <a href="#" class="submenu-item">Shortlisted Candidates</a>
+          <a href="#" class="submenu-item">Rejected Candidates</a>
+        </div>
+      </div>
+
+      <a href="#" class="menu-item"><i class="lni lni-investment"></i><span>Subscription</span></a>
+      <a href="#" class="menu-item"><i class="lni lni-bar-chart"></i><span>Report</span></a>
+      <a href="#" class="menu-item"><i class="lni lni-cog"></i><span>Settings</span></a>
+    </div>
+
+    <div class="sidebar-footer">
+      <div class="user-profile">
+        <div class="user-avatar">AX</div>
+        <div class="user-info">
+          <div class="user-name">Aionex</div>
+          <div class="user-role">Employer</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <header class="header d-flex justify-content-between align-items-center p-3">
+      <h1 class="page-title mb-0">Posted Jobs</h1>
+      <div class="header-actions d-flex align-items-center gap-3">
+        <i class="lni lni-alarm fs-4"></i>
+        <div class="dropdown">
+          <button class="btn p-0 dropdown-toggle" data-bs-toggle="dropdown">
+            <div class="user-avatar bg-primary text-white rounded-circle px-3 py-2">TC</div>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#"><i class="lni lni-user me-2"></i> Profile</a></li>
+            <li><a class="dropdown-item" href="#"><i class="lni lni-cog me-2"></i> Settings</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#"><i class="lni lni-exit me-2"></i> Logout</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <div class="content p-4">
+      <div class="card p-3">
+        <div class="table-responsive">
+          <table id="jobsTable" class="table table-striped table-bordered align-middle mb-0">
+            <thead class="text-center">
+              <tr>
+                <th>#</th>
+                <th>Job Details</th>
+                <th>Status Overview</th>
+                <th>Posted Date</th>
+                <th>Type</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td><strong>Frontend Developer</strong><br><small class="text-muted">Google — California, USA</small></td>
+                <td class="text-center">
+                  <span class="badge bg-primary">Applied: 45</span>
+                  <span class="badge bg-info text-dark">Shortlisted: 12</span>
+                  <span class="badge bg-success">Selected: 5</span>
+                  <span class="badge bg-danger">Deleted: 2</span>
+                </td>
+                <td class="text-center">2025-10-22</td>
+                <td class="text-center"><span class="badge bg-secondary">Full-Time</span></td>
+                <td class="text-center action-btns">
+                  <i class="lni lni-eye text-primary" title="View"></i>
+                  <i class="lni lni-pencil text-warning" title="Edit"></i>
+                  <i class="lni lni-trash text-danger" title="Delete"></i>
+                </td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td><strong>Backend Engineer</strong><br><small class="text-muted">Microsoft — New York, USA</small></td>
+                <td class="text-center">
+                  <span class="badge bg-primary">Applied: 60</span>
+                  <span class="badge bg-info text-dark">Shortlisted: 10</span>
+                  <span class="badge bg-success">Selected: 3</span>
+                  <span class="badge bg-danger">Deleted: 1</span>
+                </td>
+                <td class="text-center">2025-10-20</td>
+                <td class="text-center"><span class="badge bg-secondary">Remote</span></td>
+                <td class="text-center action-btns">
+                  <i class="lni lni-eye text-primary" title="View"></i>
+                  <i class="lni lni-pencil text-warning" title="Edit"></i>
+                  <i class="lni lni-trash text-danger" title="Delete"></i>
+                </td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td><strong>UI/UX Designer</strong><br><small class="text-muted">Adobe — London, UK</small></td>
+                <td class="text-center">
+                  <span class="badge bg-primary">Applied: 30</span>
+                  <span class="badge bg-info text-dark">Shortlisted: 8</span>
+                  <span class="badge bg-success">Selected: 2</span>
+                  <span class="badge bg-danger">Deleted: 1</span>
+                </td>
+                <td class="text-center">2025-10-18</td>
+                <td class="text-center"><span class="badge bg-secondary">Contract</span></td>
+                <td class="text-center action-btns">
+                  <i class="lni lni-eye text-primary" title="View"></i>
+                  <i class="lni lni-pencil text-warning" title="Edit"></i>
+                  <i class="lni lni-trash text-danger" title="Delete"></i>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+
+  <!-- DataTables JS -->
+  <script src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.7/js/dataTables.bootstrap5.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="assets/js/script.js"></script>
+
+  <script>
+    $(document).ready(function () {
+      if (!$.fn.DataTable.isDataTable('#jobsTable')) {
+        $('#jobsTable').DataTable({
+          pageLength: 5,
+          lengthMenu: [5, 10, 20, 50],
+          order: [[0, 'asc']],
+          columnDefs: [
+            { orderable: false, targets: [5] } // Disable sorting on "Action"
+          ],
+          language: {
+            search: "_INPUT_",
+            searchPlaceholder: "Search job details..."
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

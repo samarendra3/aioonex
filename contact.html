@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Contact Section</title>
+<link rel="stylesheet" href="https://cdn.lineicons.com/4.0/lineicons.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --primary-gradient: linear-gradient(135deg, #6c63ff, #8b5cf6);
+    --bg-color: #f8fafc;
+    --card-bg: #fff;
+    --text-color: #334155;
+    --subtext-color: #64748b;
+    --radius: 16px;
+    --shadow-light: rgba(0,0,0,0.06);
+    --shadow-hover: rgba(0,0,0,0.1);
+}
+
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+/* Section */
+.contact-section {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    align-items: stretch;
+    position: relative;
+}
+
+/* Contact Form */
+.contact-form {
+    flex: 1;
+    min-width: 300px;
+    background: var(--card-bg);
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px var(--shadow-light);
+    position: relative;
+    z-index: 2;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.contact-form:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 25px 60px var(--shadow-hover);
+}
+.contact-form h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    font-weight: 700;
+    position: relative;
+}
+.contact-form h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--primary-gradient);
+    border-radius: 2px;
+}
+.contact-form .form-group {
+    margin-bottom: 20px;
+}
+.contact-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: var(--radius);
+    border: 2px solid #e2e8f0;
+    font-size: 15px;
+    background: #f8fafc;
+    transition: all 0.3s ease;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #6c63ff;
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(108, 99, 255, 0.1);
+}
+.contact-form textarea {
+    min-height: 130px;
+    resize: none;
+}
+.contact-form button {
+    background: var(--primary-gradient);
+    color: #fff;
+    padding: 14px 35px;
+    border-radius: var(--radius);
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.contact-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(108, 99, 255, 0.4);
+}
+
+/* Info Cards */
+.contact-info-wrapper {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    z-index: 2;
+    position: relative;
+}
+.info-card {
+    display: flex;
+    gap: 20px;
+    background: var(--card-bg);
+    padding: 25px 20px;
+    border-radius: var(--radius);
+    box-shadow: 0 15px 40px var(--shadow-light);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    align-items: center;
+}
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 60px var(--shadow-hover);
+}
+.info-icon {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    background: var(--primary-gradient);
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 24px;
+}
+.info-content h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.info-content p {
+    font-size: 15px;
+    color: var(--subtext-color);
+    line-height: 1.5;
+}
+
+/* Background Image */
+.contact-image {
+    position: absolute;
+    top: 0;
+    right: -40px;
+    width: 50%;
+    height: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px var(--shadow-light);
+    z-index: 1;
+    transition: transform 0.5s ease;
+}
+.contact-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+.contact-image:hover img {
+    transform: scale(1.05);
+}
+.contact-image::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(135deg, rgba(108, 99, 255, 0.2), rgba(139, 92, 246, 0.2));
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .contact-section {
+        flex-direction: column;
+    }
+    .contact-image {
+        position: relative;
+        width: 100%;
+        height: 250px;
+        right: 0;
+        margin-top: 30px;
+    }
+    .contact-form, .contact-info-wrapper {
+        padding: 30px 20px;
+    }
+}
+</style>
+</head>
+<body>
+
+<section class="contact-section">
+    <div class="container">
+        <div class="contact-section-inner">
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h2>Contact Us</h2>
+                <h1>Let's Chat Reach Out To Us</h1>
+                <p>Have Question Or feedback ? We're Here To Help . Send Us a Message , And We'll Respond With In 24 Hours</p>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Enter your phone number">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" placeholder="Enter the subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" placeholder="Enter your message here..." required></textarea>
+                    </div>
+                    <button type="submit">Send Message <i class="lni lni-arrow-right"></i></button>
+                </form>
+            </div>
+             
+
+
+             <!-- Background Image -->
+            <div class="contact-image">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=80" alt="Support Team">
+            </div>
+            <!-- Info Cards -->
+            <div class="contact-info-wrapper">
+                <div class="info-card">
+                    <div class="info-icon"><i class="lni lni-map"></i></div>
+                    <div class="info-content">
+                        <h3>Our Location</h3>
+                        <p>123 Business Avenue</p>
+                        <p>New York, NY 10001</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="lni lni-phone"></i></div>
+                    <div class="info-content">
+                        <h3>Phone Number</h3>
+                        <p>+1 (555) 123-4567</p>
+                        <p>Mon-Fri: 9am-6pm</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="lni lni-envelope"></i></div>
+                    <div class="info-content">
+                        <h3>Email Address</h3>
+                        <p>info@businesspro.com</p>
+                        <p>support@businesspro.com</p>
+                    </div>
+                </div>
+            </div>
+
+           
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
